@@ -1,127 +1,99 @@
 
 # Hi, I'm Yesh Damania 👋
 
-### Data Science | Machine Learning | Artificial Intelligence | Generative AI
+### Data Science | Machine Learning | Artificial Intelligence
 
-I'm a Data Science graduate from **Stevens Institute of Technology**, with a background in Data Science, Machine Learning, Data Analytics, and Artificial Intelligence.
+I hold a Master's degree in Data Science from Stevens Institute of Technology, with a background in statistics, machine learning, artificial intelligence, and data analytics.
 
-I enjoy exploring data, solving real-world problems, and developing practical solutions using machine learning and emerging technologies. My work spans **predictive analytics, deep learning, natural language processing, and generative AI**.
+I enjoy working with data, understanding patterns, experimenting with different approaches, and building solutions to practical problems. My work ranges from statistical analysis and predictive modeling to natural language processing, deep learning, and applications involving large language models.
 
-Through academic projects, internship experience, and independent development, I've worked on data-driven solutions involving data analysis, model development, evaluation, visualization, and intelligent applications.
+My experience includes developing and evaluating machine learning models, working with unstructured data, building retrieval-based AI systems, fine-tuning language models, and deploying applications.
 
-I'm passionate about continuous learning, experimentation, and understanding how technology can be applied to solve meaningful problems across different industries.
+Previously, I worked as a Machine Learning Intern at Cognifyz Technologies and as a Teaching Assistant at Stevens Institute of Technology.
+
+This profile brings together my projects, experiments, technical interests, and the things I learn along the way.
 
 ---
 
 ## 💻 What I Work On
 
-- 📊 Data Science & Predictive Analytics
-- 🧠 Machine Learning & Deep Learning
-- 🔎 Exploratory Data Analysis & Data Visualization
-- 🤖 Artificial Intelligence & Generative AI
-- 💬 Natural Language Processing & LLM Applications
-- 📚 Retrieval-Augmented Generation (RAG)
-- 🧩 Agentic AI & Intelligent Workflows
-- ⚙️ Model Development, Evaluation & Optimization
-- ☁️ AI Application Development & Deployment
+- Data Science, Statistical Analysis & Predictive Modeling
+- Machine Learning & Deep Learning
+- Exploratory Data Analysis & Data Visualization
+- Natural Language Processing & Computer Vision
+- Generative AI & Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- Model Fine-Tuning & Evaluation
+- Agentic AI & Multi-Model Systems
+- AI Application Development & Deployment
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming & Data
+### Programming & Data Analysis
 
-`Python` `SQL` `Pandas` `NumPy` `Excel`
+`Python` `R` `SQL` `MySQL` `Pandas` `NumPy` `Excel`
 
 ### Machine Learning & Deep Learning
 
 `Scikit-learn` `XGBoost` `PyTorch` `TensorFlow`
-`Regression` `Classification` `Clustering`
-`Neural Networks` `Feature Engineering` `Model Evaluation`
+`Feature Engineering` `Statistical Analysis` `Model Evaluation`
 
-### Generative AI & NLP
+### NLP & Generative AI
 
-`Generative AI` `LLMs` `NLP` `Transformers`
-`Hugging Face` `Prompt Engineering` `RAG`
-`Fine-Tuning` `LoRA` `QLoRA` `Agentic AI`
-
-### Frameworks & Development Tools
-
-`LangChain` `Gradio` `Streamlit` `Flask`
-`Git` `GitHub` `Jupyter Notebook` `Google Colab`
+`NLP` `Transformers` `LLMs` `Hugging Face`
+`Prompt Engineering` `RAG` `LoRA` `QLoRA`
+`LangChain` `Agentic AI`
 
 ### Vector Databases & Retrieval
 
 `ChromaDB` `Embeddings` `Semantic Search`
 `Sentence Transformers` `Document Reranking`
 
+### Frameworks & Development Tools
+
+`Flask` `Gradio` `Streamlit` `Git` `GitHub`
+`Jupyter Notebook` `Google Colab`
+
 ### AI Platforms & Deployment
 
 `OpenAI` `Groq` `OpenRouter` `Ollama`
 `Modal` `Render` `Weights & Biases`
 
-### Data Visualization & Business Intelligence
+### Data Visualization
 
 `Matplotlib` `Seaborn` `Plotly` `Power BI` `Tableau`
 
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-## 💰 [The Price Is Right — Intelligent Product Pricing and Deal Discovery](https://github.com/damaniayesh/The_Price_Is_Right)
+## 🔬 [MedEvidence AI](https://github.com/damaniayesh/MedEvidence-AI)
 
-An end-to-end product price prediction and deal discovery system combining traditional machine learning, deep learning, large language models, retrieval-augmented generation, and multi-agent orchestration.
+A biomedical literature research application that explores how large language models can retrieve and interpret information from scientific publications.
 
-The application estimates product values, identifies potential savings, and discovers promising deals through an interactive dashboard.
+The project uses PubMed articles, vector embeddings, semantic search, and document reranking to generate responses supported by relevant research sources. It also includes an evaluation framework to examine retrieval and response quality.
 
-**Key capabilities:**
-
-- Product data collection, cleaning, and preprocessing
-- Traditional machine learning and deep learning models
-- Llama model fine-tuning using QLoRA
-- Base and fine-tuned model evaluation
-- Retrieval-augmented price estimation
-- Cloud-based model inference
-- Ensemble price prediction
-- Multi-agent deal discovery and notifications
-- Interactive Gradio dashboard
-
-**Tech:** Python • Scikit-learn • XGBoost • PyTorch • Hugging Face • QLoRA • ChromaDB • Modal • Gradio
+**Tech:** Python • LangChain • ChromaDB • OpenAI • RAG • Gradio
 
 ---
 
-## 🔬 [MedEvidence AI — Biomedical Literature Research](https://github.com/damaniayesh/MedEvidence-AI)
+## 💰 [The Price Is Right](https://github.com/damaniayesh/The_Price_Is_Right)
 
-A Retrieval-Augmented Generation research prototype designed to explore biomedical literature and generate evidence-grounded responses using research articles retrieved from PubMed.
+An end-to-end project exploring different approaches to product price prediction, from traditional machine learning and neural networks to fine-tuned large language models.
 
-**Key capabilities:**
+The project combines model training, evaluation, retrieval-augmented generation, ensemble predictions, and cloud-based inference using Modal. These components are brought together in a multi-agent application that discovers online deals and identifies potential savings.
 
-- Biomedical literature collection using PubMed
-- Document processing and chunking
-- Vector embeddings and semantic search
-- LLM-based document reranking
-- Evidence-grounded response generation
-- Source references and article metadata
-- Retrieval and answer evaluation
-- Interactive evaluation dashboard
-
-**Tech:** Python • LangChain • OpenAI • ChromaDB • RAG • Gradio
+**Tech:** Python • Scikit-learn • PyTorch • Hugging Face • QLoRA • ChromaDB • Modal • Gradio
 
 ---
 
-## 🏢 [InsureLLM — Insurance Knowledge Retrieval System](https://github.com/damaniayesh/Insurellm_Expert_Assistant)
+## 🏢 [InsureLLM](https://github.com/damaniayesh/Insurellm_Expert_Assistant)
 
-A Retrieval-Augmented Generation application that answers questions using information from insurance company documents, including employee information, products, contracts, and company knowledge.
+A document-based knowledge retrieval system developed to answer questions using company information, including insurance products, contracts, and employee records.
 
-**Key capabilities:**
-
-- Document processing and indexing
-- Vector embeddings and semantic retrieval
-- 2D and 3D embedding visualization
-- Retrieval-Augmented Generation
-- Conversation-aware query rewriting
-- Document reranking
-- Retrieval and response evaluation
+The project explores document chunking, embeddings, semantic search, query rewriting, reranking, and evaluation to improve the relevance of retrieved information and generated responses.
 
 **Tech:** Python • OpenAI • LiteLLM • ChromaDB • RAG • Gradio
 
@@ -129,37 +101,21 @@ A Retrieval-Augmented Generation application that answers questions using inform
 
 ## 🎮 [Connect Four LLM Arena](https://github.com/damaniayesh/Connect-Four-llm-arena)
 
-An interactive application where different large language models compete against each other in the classic Connect Four game.
+An interactive application where large language models compete against one another in Connect Four.
 
-The application explores how language models make decisions and perform in a structured gaming environment.
-
-**Key capabilities:**
-
-- Multi-model gameplay
-- LLM-based decision-making
-- Interactive game visualization
-- Model behavior exploration
-- OpenRouter API integration
-- Web application deployment
+The project explores how different language models approach strategic decisions within a structured environment. The application is built using Gradio and deployed on Render.
 
 **Tech:** Python • Gradio • LLMs • OpenRouter • Render
 
-🌐 [Explore the Application](https://connect-four-llm-arena.onrender.com/?__theme=dark)
+[Explore the Application](https://connect-four-llm-arena.onrender.com/?__theme=dark)
 
 ---
 
 ## 💳 [Credit Card Approval Prediction](https://github.com/damaniayesh/Credit-Card-Approval-Prediction)
 
-A machine learning project focused on predicting credit card application approval outcomes using applicant information and credit history data.
+A machine learning project that uses applicant information and credit history to predict credit card application approval outcomes.
 
-**Key capabilities:**
-
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Feature preparation
-- Classification model development
-- Machine learning model comparison
-- Model performance evaluation
+The project involves exploratory data analysis, data preprocessing, feature preparation, and comparison of classification models to understand their predictive performance.
 
 **Tech:** Python • Pandas • NumPy • Scikit-learn • Machine Learning
 
@@ -167,106 +123,68 @@ A machine learning project focused on predicting credit card application approva
 
 ## 👥 [Customer Segmentation](https://github.com/damaniayesh/Customer_Segmentation)
 
-A data science project that uses K-Means clustering to identify customer groups based on income and spending characteristics, supporting targeted marketing strategies.
+A customer analytics project that uses unsupervised learning to identify groups of customers based on their income and spending characteristics.
 
-**Key capabilities:**
+K-Means clustering and the elbow method are used to identify customer segments and explore how these insights can support targeted marketing strategies.
 
-- Customer data exploration
-- Data preprocessing
-- Unsupervised machine learning
-- K-Means clustering
-- Elbow method for cluster selection
-- Customer segmentation visualization
-
-**Tech:** Python • Pandas • Scikit-learn • Matplotlib • K-Means Clustering
+**Tech:** Python • Pandas • Scikit-learn • Matplotlib
 
 ---
 
-## 📂 Other Projects
+## Other Projects
 
-- [Outsmart LLM Arena](https://github.com/damaniayesh/outsmart-llm-arena) — Multi-model strategy and negotiation environment.
-- [AI Prior Authorization Agent](https://github.com/damaniayesh/AI-Prior-Authorization-Agent) — Healthcare authorization and document verification workflow.
-- [AI Invoice Processing Agent](https://github.com/damaniayesh/AI_Invoice_Processing_Agent) — Invoice validation, purchase order verification, and duplicate detection.
-- [Multi-Model Python-to-C++ Code Converter](https://github.com/damaniayesh/Multi-Model-Python-to-C-_Code_Converter) — LLM-based code conversion and execution performance comparison.
-- [MedPlain AI](https://github.com/damaniayesh/MedPlain-AI-Medical-Translator) — Medical terminology simplification using large language models.
+- [Outsmart LLM Arena](https://github.com/damaniayesh/outsmart-llm-arena) — Exploring negotiation and strategic behavior across language models.
+- [Multi-Model Python-to-C++ Code Converter](https://github.com/damaniayesh/Multi-Model-Python-to-C-_Code_Converter) — Code conversion and execution performance comparison using different LLMs.
+- [AI Prior Authorization Agent](https://github.com/damaniayesh/AI-Prior-Authorization-Agent) — Healthcare authorization requirements and document verification.
+- [AI Invoice Processing Agent](https://github.com/damaniayesh/AI_Invoice_Processing_Agent) — Invoice validation and purchase order verification through tool calling.
 - [Synthetic Healthcare Data Factory](https://github.com/damaniayesh/Synthetic-Healthcare-Data-Factory) — Synthetic healthcare data generation.
-- [Meeting Minutes Generator](https://github.com/damaniayesh/Meeting_Minutes_Generator) — Automated meeting transcription and summarization.
-- [ModelGuard](https://github.com/damaniayesh/ModelGuard-AI_Project_Readiness_Reviewer) — AI-based project readiness review.
+- [MedPlain AI](https://github.com/damaniayesh/MedPlain-AI-Medical-Translator) — Simplifying complex medical terminology using language models.
+- [Meeting Minutes Generator](https://github.com/damaniayesh/Meeting_Minutes_Generator) — Meeting transcription and summarization.
+- [ModelGuard](https://github.com/damaniayesh/ModelGuard-AI_Project_Readiness_Reviewer) — AI-based technical project readiness review.
 
-[Explore All My Repositories →](https://github.com/damaniayesh?tab=repositories)
+[Explore All My Repositories](https://github.com/damaniayesh?tab=repositories)
 
 ---
 
-# 📚 Currently Exploring
+# 📚 Research & Learning Interests
 
-I'm continuously expanding my knowledge across **Data Science, Machine Learning, Artificial Intelligence, and emerging technologies**.
+I'm interested in understanding how different machine learning and AI approaches perform on real-world problems.
 
-### Areas of Focus
+Some areas I enjoy exploring include:
 
-```text
-Data Science & Analytics
-        ↓
-Machine Learning
-        ↓
-Deep Learning & NLP
-        ↓
-Generative AI & LLMs
-        ↓
-Retrieval-Augmented Generation
-        ↓
-Agentic AI & Intelligent Systems
-        ↓
-Model Evaluation & Optimization
-        ↓
-AI Application Development & Deployment
-```
+- Statistical Learning & Predictive Modeling
+- Natural Language Processing
+- Generative AI & Large Language Models
+- Information Retrieval & Semantic Search
+- Model Fine-Tuning, Optimization & Evaluation
+- Agentic AI & Multi-Model Systems
+- Reliable and Responsible AI Applications
 
-I'm particularly interested in understanding how these technologies can be combined to develop practical, reliable, and data-driven solutions across different industries.
+I enjoy learning through hands-on projects, comparing approaches, understanding their limitations, and improving existing implementations.
 
 ---
 
 # ✍️ Writing & Knowledge Sharing
 
-I enjoy documenting my projects, technical implementations, experiments, and learning experiences.
+I use my GitHub repositories to document projects, experiments, and technical implementations.
 
-Topics I explore include:
-
-- Data Science & Analytics
-- Machine Learning Algorithms
-- Deep Learning
-- Natural Language Processing
-- Generative AI
-- Large Language Models
-- Retrieval-Augmented Generation
-- Model Fine-Tuning & Evaluation
-- Agentic AI
-- Emerging Technologies
-
-📝 [Explore My Medium Profile](https://medium.com/@damaniayesh678)
+I also share my learning and interests through my portfolio and Medium profile.
 
 ---
 
-# 🎯 Career Interests
+# Career Interests
 
-I'm interested in opportunities involving:
+I'm interested in opportunities across **Data Science, Machine Learning, Artificial Intelligence, Data Analytics, and Applied Research**.
 
-**Data Science • Machine Learning • Artificial Intelligence • Data Analytics • AI/ML Engineering • Applied Research**
-
-I enjoy roles that combine analytical thinking, problem-solving, experimentation, technical development, and continuous learning to create meaningful solutions.
+I enjoy work that involves understanding problems, exploring data, experimenting with different methods, and translating ideas into practical solutions.
 
 ---
 
 # 🤝 Let's Connect
 
-I'm always interested in connecting with people working across **Data Science, Machine Learning, Artificial Intelligence, and emerging technologies**.
+I'm always happy to connect with people who share an interest in data, artificial intelligence, research, and technology.
 
-📧 **Email:** [ydamania4@gmail.com](mailto:ydamania4@gmail.com)
-💼 **LinkedIn:** [linkedin.com/in/yeshdamania](https://www.linkedin.com/in/yeshdamania/)
-🌐 **Portfolio:** [yeshdamania.netlify.app](https://yeshdamania.netlify.app/)
+📧 **Email:** [ydamania4@gmail.com](mailto:ydamania4@gmail.com)<br>
+💼 **LinkedIn:** [linkedin.com/in/yeshdamania](https://www.linkedin.com/in/yeshdamania/)<br>
+🌐 **Portfolio:** [yeshdamania.netlify.app](https://yeshdamania.netlify.app/)<br>
 ✍️ **Medium:** [medium.com/@damaniayesh678](https://medium.com/@damaniayesh678)
-
----
-
-### "Learn. Build. Experiment. Improve."
-
-⭐ Feel free to explore my repositories and follow my journey in Data Science, Machine Learning, and Artificial Intelligence.
